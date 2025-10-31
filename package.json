@@ -1,0 +1,16 @@
+{
+  "name": "tennis-kata-tdd",
+  "version": "1.0.0",
+  "description": "Tennis Kata using Kent Beck's TDD approach",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["tdd", "tennis", "kata"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
